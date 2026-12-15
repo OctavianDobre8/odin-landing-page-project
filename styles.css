@@ -118,3 +118,22 @@ h2 {
   padding-top: 8px;
   text-align: center;
 }
+
+.info .container {
+  padding-bottom: 120px;
+}
+
+.quote{
+  background-color: #e5e7eb;
+  padding: 120px;
+}
+
+.quote .text {
+  font-style: italic;
+  font-size: 36px;
+}
+
+.quote .person {
+  font-weight: 300;
+  color: #1f2937;
+}
