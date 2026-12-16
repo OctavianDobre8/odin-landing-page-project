@@ -53,6 +53,10 @@ header .container {
   align-items: center;
 }
 
+.logo {
+  font-weight: 700;
+}
+
 header a,
 .left p {
   font-size: 18px;
@@ -79,6 +83,9 @@ button {
   color: var(--dark);
   border: none;
   padding: 8px 32px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .left {
@@ -162,6 +169,7 @@ h2 {
 
 .quote .person {
   color: var(--dark);
+  font-size: 24px;
   font-weight: 700;
   align-self: flex-end;
 }
@@ -188,9 +196,6 @@ h2 {
 
 .cta-box button {
   border: 2px solid var(--dark);
-  font-size: 18px;
-  font-weight: 700;
-  font-family: inherit;
   padding: 6px 32px;
 }
 
